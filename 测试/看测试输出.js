@@ -1,0 +1,1 @@
+let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{let o;try{o=JSON.parse(s)}catch(e){console.log("RAW",s.slice(0,200));return}if(typeof o==="string")o=JSON.parse(o);console.log("通过",o.通过,"/",o.总断言,"失败",o.失败);console.log(JSON.stringify(o.失败明细||[]).slice(0,1500));})
