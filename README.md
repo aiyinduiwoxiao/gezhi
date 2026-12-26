@@ -4,6 +4,8 @@
 版权所有 (C) 2026 刘俊彦（字镇朴）  
 许可：README 等文档 CC BY-SA 4.0；格致.html 的 HTML/CSS/JS 代码与脚本 AGPL-3.0-or-later（见 LICENSE）。
 
+仓库：<https://gitee.com/ljyzp/gezhi> · <https://github.com/aiyinduiwoxiao/gezhi>
+
 格致是一个**单文件、零依赖**的中文知识画布。所有内容都是可拖动的“块”，块之间用父块号表达层级；代码块可以生成函数调用图，支持调用链追踪和“已阅”标记。整个应用只有一个 `格致.html`，双击用浏览器打开即可，不需要安装、构建或启动服务器。
 
 ## 格致首发说明
